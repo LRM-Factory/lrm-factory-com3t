@@ -1,0 +1,2171 @@
+[{
+	"metagroup": "ISSN",
+	"value": "ISSN",
+	"code": "011$a",
+	"multiple": false
+}, {
+	"metagroup": "ISSN",
+	"value": "ISSN_QUALIFIER",
+	"code": "011$b",
+	"multiple": false
+}, {
+	"metagroup": "ISSN",
+	"value": "ISSN_TERMS_OF_AVAILABILITY",
+	"code": "011$d",
+	"multiple": false
+}, {
+	"metagroup": "ISSN",
+	"value": "ISSN_LINK",
+	"code": "011$f",
+	"multiple": false
+}, {
+	"metagroup": "ISSN",
+	"value": "ISSN_LINK_CANCELLED",
+	"code": "011$g",
+	"multiple": false
+}, {
+	"metagroup": "ISSN",
+	"value": "ISSN_CANCELLED",
+	"code": "011$y",
+	"multiple": false
+}, {
+	"metagroup": "ISSN",
+	"value": "ISSN_ERRONEOUS",
+	"code": "011$z",
+	"multiple": false
+}, {
+	"metagroup": "ISSN",
+	"value": "ISSN_CENTER_CODE",
+	"code": "802$a",
+	"multiple": false
+}, {
+	"metagroup": "PERIODIC",
+	"value": "PERIODIC_URL",
+	"code": "011$6",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_BIBLIO_DATE",
+	"value": "SPECIFIC_BIBLIO_DATE_OF_CREATION",
+	"code": "099$c",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_BIBLIO_DATE",
+	"value": "SPECIFIC_BIBLIO_DATE_LAST_MODIFIED",
+	"code": "099$d",
+	"multiple": false
+}, {
+	"metagroup": "GENERAL_PROCESSING",
+	"value": "GENERAL_PROCESSING",
+	"code": "100$a",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_THE_RESOURCE",
+	"code": "101$a",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_INTERMEDIATE_TEXT",
+	"code": "101$b",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_THE_ORIGINAL_WORK",
+	"code": "101$c",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_THE_SUMMARY",
+	"code": "101$d",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_CONTENT_PAGES",
+	"code": "101$e",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_THE_TITLE_PAGE",
+	"code": "101$f",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_TITLE_PROPER",
+	"code": "101$g",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_ACCOMPANYING_MATERIAL",
+	"code": "101$i",
+	"multiple": false
+}, {
+	"metagroup": "LANGUAGE",
+	"value": "LANGUAGE_OF_SUBTITLES",
+	"code": "101$j",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION_COUNTRY",
+	"value": "COUNTRY_OF_PUBLICATION",
+	"code": "102$a",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION_COUNTRY",
+	"value": "CODE_PLACE_OF_PUBLICATION",
+	"code": "102$b",
+	"multiple": false
+}, {
+	"metagroup": "FINGERPRINT",
+	"value": "FINGERPRINT_IDENTIFIER",
+	"code": "012$a",
+	"multiple": false
+}, {
+	"metagroup": "ISBN",
+	"value": "ISBN",
+	"code": "010$a",
+	"multiple": false
+}, {
+	"metagroup": "ISBN",
+	"value": "ISBN_QUALIFIER",
+	"code": "010$b",
+	"multiple": false
+}, {
+	"metagroup": "ISBN",
+	"value": "ISBN_TERMS_OF_AVAILABILITY",
+	"code": "010$d",
+	"multiple": false
+}, {
+	"metagroup": "ISBN",
+	"value": "ISBN_ERRONEOUS",
+	"code": "010$z",
+	"multiple": false
+}, {
+	"metagroup": "ISMN",
+	"value": "ISMN",
+	"code": "013$a",
+	"multiple": false
+}, {
+	"metagroup": "ISMN",
+	"value": "ISMN_TERMS_OF_AVAILABILITY",
+	"code": "013$d",
+	"multiple": false
+}, {
+	"metagroup": "ARTICLE_IDENTIFIER",
+	"value": "ARTICLE_IDENTIFIER_SYSTEM_CODE",
+	"code": "014$2",
+	"multiple": false
+}, {
+	"metagroup": "ARTICLE_IDENTIFIER",
+	"value": "ARTICLE_IDENTIFIER",
+	"code": "014$a",
+	"multiple": false
+}, {
+	"metagroup": "ISRN",
+	"value": "ISRN",
+	"code": "015$a",
+	"multiple": false
+}, {
+	"metagroup": "NORM_NUMBER",
+	"value": "NORM_NUMBER",
+	"code": "017$a",
+	"multiple": false
+}, {
+	"metagroup": "NATIONAL_BIBLIOGRAPHY",
+	"value": "NATIONAL_BIBLIOGRAPHY_COUNTRY_CODE",
+	"code": "020$a",
+	"multiple": false
+}, {
+	"metagroup": "NATIONAL_BIBLIOGRAPHY",
+	"value": "RESSOURCE_IDENTIFIER_NATIONAL_LIBRARY",
+	"code": "020$b",
+	"multiple": false
+}, {
+	"metagroup": "NATIONAL_BIBLIOGRAPHY",
+	"value": "NATIONAL_BIBLIOGRAPHY_NUMBER",
+	"code": "020$b",
+	"multiple": false
+}, {
+	"metagroup": "LEGAL_DEPOSIT",
+	"value": "LEGAL_DEPOSIT_COUNTRY_CODE",
+	"code": "021$a",
+	"multiple": false
+}, {
+	"metagroup": "LEGAL_DEPOSIT",
+	"value": "LEGAL_DEPOSIT_NUMBER",
+	"code": "021$b",
+	"multiple": false
+}, {
+	"metagroup": "GOVERNMENT_PUBLICATION",
+	"value": "GOVERNMENT_PUBLICATION_COUNTRY_CODE",
+	"code": "022$a",
+	"multiple": false
+}, {
+	"metagroup": "GOVERNMENT_PUBLICATION",
+	"value": "GOVERNMENT_PUBLICATION_NUMBER",
+	"code": "022$b",
+	"multiple": false
+}, {
+	"metagroup": "GOVERNMENT_PUBLICATION",
+	"value": "GOVERNMENT_PUBLICATION_ERRONEOUS_NUMBER",
+	"code": "022$z",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_029",
+	"value": "MARC_FIELD_029$A",
+	"code": "029$a",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_CONTROL_NUMBER",
+	"value": "OTHER_CONTROL_NUMBER",
+	"code": "035$a",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_CONTROL_NUMBER",
+	"value": "OTHER_CONTROL_NUMBER_ERRONEOUS",
+	"code": "035$z",
+	"multiple": false
+}, {
+	"metagroup": "CODEN",
+	"value": "CODEN",
+	"code": "040$a",
+	"multiple": false
+}, {
+	"metagroup": "EAN",
+	"value": "EAN",
+	"code": "073$a",
+	"multiple": false
+}, {
+	"metagroup": "EAN",
+	"value": "EAN_QUALIFIER",
+	"code": "073$b",
+	"multiple": false
+}, {
+	"metagroup": "LOCAL_IDENTIFIER",
+	"value": "LOCAL_IDENTIFIER",
+	"code": "090$a",
+	"multiple": false
+}, {
+	"metagroup": "CODED_FIELD",
+	"value": "CODED_FIELD_TEXTUAL_MATERIAL",
+	"code": "106$a",
+	"multiple": false
+}, {
+	"metagroup": "MICROFORM",
+	"value": "MICROFORM_CODED_DATA",
+	"code": "130$a",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "MARC_FIELD_200$9",
+	"code": "200$9",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "TITLE_PROPER",
+	"code": "200$a",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "TYPE_OF_RESOURCE",
+	"code": "200$b",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "VARIANT_TITLE_OTHER_AUTHOR",
+	"code": "200$c",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "PARALLEL_TITLE",
+	"code": "200$d",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "SUBTITLE",
+	"code": "200$e",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "FIRST_STATEMENT_OF_RESPONSIBILITY",
+	"code": "200$f",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "SEC_STATEMENT_OF_RESPONSIBILITY",
+	"code": "200$g",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "TITLE_PROPER_NUMBER_OF_PART",
+	"code": "200$h",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "TITLE_PROPER_NAME_OF_PART",
+	"code": "200$i",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "PARALLEL_TITLE_LANGUAGE",
+	"code": "200$z",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "RECORD_KEY",
+	"code": "200$6",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_MATERIAL",
+	"value": "SPECIFIC_MATERIAL_DESIGNATION",
+	"code": "215$a",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_MATERIAL",
+	"value": "OTHER_PHYSICAL_DETAILS",
+	"code": "215$c",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_MATERIAL",
+	"value": "DIMENSIONS",
+	"code": "215$d",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_MATERIAL",
+	"value": "ACCOMPANYING_MATERIAL",
+	"code": "215$e",
+	"multiple": false
+}, {
+	"metagroup": "REMAINDER",
+	"value": "REMAINDER_OF_TITLE",
+	"code": "245$b",
+	"multiple": false
+}, {
+	"metagroup": "DATES_OF_COVERAGE",
+	"value": "NUMBERING_OR_DATES_OF_COVERAGE",
+	"code": "207$a",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_NUMBERING",
+	"value": "SPECIFIC_VOLUME_NUMBER",
+	"code": "209$b",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_NUMBERING",
+	"value": "SPECIFIC_CONTAINER_NUMBER",
+	"code": "209$d",
+	"multiple": false
+}, {
+	"metagroup": "SPECIFIC_NUMBERING",
+	"value": "SPECIFIC_NUMBER_OF_PAGES",
+	"code": "209$h",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "NOTE_ON_PUBLICATION",
+	"code": "306$a",
+	"multiple": false
+}, {
+	"metagroup": "PUBLICATION",
+	"value": "NOTE_ON_PUBLICATION_SPECIFIC_LINK",
+	"code": "306$u",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_TITLE",
+	"value": "NOTE_ON_TITLE_AND_RESPONSIBILITY",
+	"code": "304$a",
+	"multiple": false
+}, {
+	"metagroup": "GENERAL_NOTE",
+	"value": "GENERAL_NOTE",
+	"code": "300$a",
+	"multiple": false
+}, {
+	"metagroup": "GENERAL_NOTE",
+	"value": "GENERAL_NOTE_SPECIFIC_LINK",
+	"code": "300$u",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_IDENTIFICATION_NUMBER",
+	"value": "NOTE_ON_IDENTIFICATION_NUMBER",
+	"code": "301$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_CODED_INFORMATION",
+	"value": "NOTE_ON_CODED_INFORMATION",
+	"code": "302$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_DESCRIPTIVE_INFORMATION",
+	"value": "NOTE_ON_DESCRIPTIVE_INFORMATION",
+	"code": "303$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_EDITION",
+	"value": "NOTE_ON_EDITION",
+	"code": "305$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_EDITION",
+	"value": "NOTE_ON_EDITION_SPECIFIC_LINK",
+	"code": "305$u",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_PHYSICAL_DESCRIPTION",
+	"value": "NOTE_ON_PHYSICAL_DESCRIPTION",
+	"code": "307$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_MATERIAL",
+	"value": "NOTE_ON_MATERIAL",
+	"code": "315$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_MATERIAL",
+	"value": "NOTE_ON_MATERIAL_SPECIFIC_LINK",
+	"code": "315$u",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_COPY_IN_HAND",
+	"value": "NOTE_ON_COPY_IN_HAND",
+	"code": "316$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_AVAILABILITY",
+	"value": "NOTE_ON_AVAILABILITY",
+	"code": "310$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_RESPONSIBILITY",
+	"value": "NOTE_ON_RESPONSIBILITY",
+	"code": "314$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_LINKING_ENTRY",
+	"value": "NOTE_ON_LINKING_ENTRY",
+	"code": "311$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_RELATED_TITLES",
+	"value": "NOTE_ON_RELATED_TITLES",
+	"code": "312$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_ACTION",
+	"value": "NOTE_ON_ACTION_INSTITUTION",
+	"code": "318$5",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_ACTION",
+	"value": "NOTE_ON_ACTION",
+	"code": "318$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_BIBLIOGRAPHY",
+	"value": "NOTE_ON_BIBLIOGRAPHY",
+	"code": "320$a",
+	"multiple": false
+}, {
+	"metagroup": "EDITION_STATEMENT",
+	"value": "EDITION_STATEMENT",
+	"code": "205$a",
+	"multiple": false
+}, {
+	"metagroup": "EDITION_STATEMENT",
+	"value": "ISSUE_STATEMENT",
+	"code": "205$b",
+	"multiple": false
+}, {
+	"metagroup": "EDITION_STATEMENT",
+	"value": "FIRST_STATEMENT_OF_RESPONSIBILITY_OF_EDITION",
+	"code": "205$f",
+	"multiple": false
+}, {
+	"metagroup": "EDITION_STATEMENT",
+	"value": "SEC_STATEMENT_OF_RESPONSIBILITY_OF_EDITION",
+	"code": "205$g",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_REPRODUCTION",
+	"value": "NOTE_ON_REPRODUCTION",
+	"code": "325$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_REPRODUCTION",
+	"value": "NOTE_ON_REPRODUCTION_SPECIFIC_LINK",
+	"code": "325$u",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_FREQUENCY",
+	"value": "NOTE_ON_FREQUENCY",
+	"code": "326$a",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_FREQUENCY",
+	"value": "DATES_OF_FREQUENCY",
+	"code": "326$b",
+	"multiple": false
+}, {
+	"metagroup": "SOURCE_OF_ACQUISITION",
+	"value": "SOURCE_OF_ACQUISITION",
+	"code": "345$a",
+	"multiple": false
+}, {
+	"metagroup": "SOURCE_OF_ACQUISITION",
+	"value": "STOCK_NUMBER",
+	"code": "345$b",
+	"multiple": false
+}, {
+	"metagroup": "NOTE_ON_ACADEMIC_WORK",
+	"value": "NOTE_ON_ACADEMIC_WORK",
+	"code": "328$a",
+	"multiple": false
+}, {
+	"metagroup": "FACSIMILE_NOTE",
+	"value": "FACSIMILE_NOTE",
+	"code": "324$a",
+	"multiple": false
+}, {
+	"metagroup": "LOCAL_NOTE",
+	"value": "LOCAL_NOTE",
+	"code": "346$a",
+	"multiple": false
+}, {
+	"metagroup": "EDITION",
+	"value": "DATE_OF_PUBLICATION",
+	"code": "210$d",
+	"multiple": false
+}, {
+	"metagroup": "EDITION",
+	"value": "PLACE_OF_MANUFACTURE",
+	"code": "210$e",
+	"multiple": false
+}, {
+	"metagroup": "EDITION",
+	"value": "ADDRESS_OF_MANUFACTURER",
+	"code": "210$f",
+	"multiple": false
+}, {
+	"metagroup": "EDITION",
+	"value": "NAME_OF_MANUFACTURER",
+	"code": "210$g",
+	"multiple": false
+}, {
+	"metagroup": "EDITION",
+	"value": "DATE_OF_MANUFACTURE",
+	"code": "210$h",
+	"multiple": false
+}, {
+	"metagroup": "EDITION",
+	"value": "PUBLISHER_NAME",
+	"code": "210$c",
+	"multiple": true
+}, {
+	"metagroup": "EDITION",
+	"value": "ADDRESS_OF_PUBLISHER",
+	"code": "210$b",
+	"multiple": false
+}, {
+	"metagroup": "EDITION",
+	"value": "PLACE_OF_PUBLICATION",
+	"code": "210$a",
+	"multiple": true
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_TITLE",
+	"code": "225$a",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_PARALLEL_TITLE",
+	"code": "225$d",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_OTHER_TITLE_INFORMATION",
+	"code": "225$e",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_NUMBER_OF_PART",
+	"code": "225$h",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_NAME_OF_PART",
+	"code": "225$i",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_VOLUME",
+	"code": "225$v",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_ISSN",
+	"code": "225$x",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "COLLECTION_LANGUAGE_OF_PARALLEL_TITLE",
+	"code": "225$z",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTION",
+	"value": "NOTE_ON_COLLECTION",
+	"code": "308$a",
+	"multiple": false
+}, {
+	"metagroup": "SOURCE_OF_INDEXING",
+	"value": "SOURCE_OF_INDEXING",
+	"code": "321$a",
+	"multiple": false
+}, {
+	"metagroup": "SOURCE_OF_INDEXING",
+	"value": "SOURCE_OF_INDEXING_SPECIFIC_LINK",
+	"code": "321$u",
+	"multiple": false
+}, {
+	"metagroup": "SOURCE_OF_INDEXING",
+	"value": "SOURCE_OF_INDEXING_ISSN",
+	"code": "321$x",
+	"multiple": false
+}, {
+	"metagroup": "REALIZATION",
+	"value": "NOTE_ON_CONTENT",
+	"code": "327$a",
+	"multiple": false
+}, {
+	"metagroup": "REALIZATION",
+	"value": "SUMMARY_OF_CONTENT",
+	"code": "330$a",
+	"multiple": false
+}, {
+	"metagroup": "REALIZATION",
+	"value": "NOTE_ON_REWARD",
+	"code": "334$a",
+	"multiple": false
+}, {
+	"metagroup": "SERIES",
+	"value": "SERIES_LINK",
+	"code": "410$0",
+	"multiple": false
+}, {
+	"metagroup": "SERIES",
+	"value": "SERIES_IDENTIFIER",
+	"code": "410$3",
+	"multiple": false
+}, {
+	"metagroup": "SERIES",
+	"value": "SERIES_TITLE",
+	"code": "410$t",
+	"multiple": false
+}, {
+	"metagroup": "SERIES",
+	"value": "SERIES_VOLUME",
+	"code": "410$v",
+	"multiple": false
+}, {
+	"metagroup": "SERIES",
+	"value": "SERIES_ISSN",
+	"code": "410$x",
+	"multiple": false
+}, {
+	"metagroup": "SERIES_PLACE_OF_PUBLICATION",
+	"value": "SERIES_PLACE_OF_PUBLICATION",
+	"code": "410$c",
+	"multiple": false
+}, {
+	"metagroup": "SUB_SERIES",
+	"value": "SUB_SERIES_LINK",
+	"code": "411$0",
+	"multiple": false
+}, {
+	"metagroup": "SUB_SERIES",
+	"value": "SUB_SERIES_TITLE",
+	"code": "411$t",
+	"multiple": false
+}, {
+	"metagroup": "SUB_SERIES",
+	"value": "SUB_SERIES_ISSN",
+	"code": "411$x",
+	"multiple": false
+}, {
+	"metagroup": "SUPPLEMENT",
+	"value": "SUPPLEMENT_LINK",
+	"code": "421$0",
+	"multiple": false
+}, {
+	"metagroup": "SUPPLEMENT",
+	"value": "SUPPLEMENT_TITLE",
+	"code": "421$t",
+	"multiple": false
+}, {
+	"metagroup": "SUPPLEMENT",
+	"value": "SUPPLEMENT_ISSN",
+	"code": "421$x",
+	"multiple": false
+}, {
+	"metagroup": "PARENT_SUPPLEMENT",
+	"value": "PARENT_SUPPLEMENT_LINK",
+	"code": "422$0",
+	"multiple": false
+}, {
+	"metagroup": "PARENT_SUPPLEMENT",
+	"value": "PARENT_SUPPLEMENT_TITLE",
+	"code": "422$t",
+	"multiple": false
+}, {
+	"metagroup": "PARENT_SUPPLEMENT",
+	"value": "PARENT_SUPPLEMENT_ISSN",
+	"code": "422$x",
+	"multiple": false
+}, {
+	"metagroup": "ISSUED_WITH",
+	"value": "ISSUED_WITH_LINK",
+	"code": "423$0",
+	"multiple": false
+}, {
+	"metagroup": "ISSUED_WITH",
+	"value": "ISSUED_WITH_AUTHOR",
+	"code": "423$a",
+	"multiple": false
+}, {
+	"metagroup": "ISSUED_WITH",
+	"value": "ISSUED_WITH_TITLE",
+	"code": "423$t",
+	"multiple": false
+}, {
+	"metagroup": "ISSUED_WITH",
+	"value": "ISSUED_WITH_ISSN",
+	"code": "423$x",
+	"multiple": false
+}, {
+	"metagroup": "UPDATE",
+	"value": "UPDATE_LINK",
+	"code": "425$0",
+	"multiple": false
+}, {
+	"metagroup": "UPDATE",
+	"value": "UPDATE_AUTHOR",
+	"code": "425$a",
+	"multiple": false
+}, {
+	"metagroup": "UPDATE",
+	"value": "UPDATE_TITLE",
+	"code": "425$t",
+	"multiple": false
+}, {
+	"metagroup": "UPDATE",
+	"value": "UPDATE_ISSN",
+	"code": "425$x",
+	"multiple": false
+}, {
+	"metagroup": "UPDATED",
+	"value": "UPDATED_LINK",
+	"code": "424$0",
+	"multiple": false
+}, {
+	"metagroup": "UPDATED",
+	"value": "UPDATED_AUTHOR",
+	"code": "424$a",
+	"multiple": false
+}, {
+	"metagroup": "UPDATED",
+	"value": "UPDATED_TITLE",
+	"code": "424$t",
+	"multiple": false
+}, {
+	"metagroup": "UPDATED",
+	"value": "UPDATED_ISSN",
+	"code": "424$x",
+	"multiple": false
+}, {
+	"metagroup": "CONTINUES",
+	"value": "CONTINUES_LINK",
+	"code": "430$0",
+	"multiple": false
+}, {
+	"metagroup": "CONTINUES",
+	"value": "CONTINUES_TITLE",
+	"code": "430$t",
+	"multiple": false
+}, {
+	"metagroup": "CONTINUES",
+	"value": "CONTINUES_ISSN",
+	"code": "430$x",
+	"multiple": false
+}, {
+	"metagroup": "PARALLEL_CONTINUES",
+	"value": "PARALLEL_CONTINUES_LINK",
+	"code": "431$0",
+	"multiple": false
+}, {
+	"metagroup": "PARALLEL_CONTINUES",
+	"value": "PARALLEL_CONTINUES_TITLE",
+	"code": "431$t",
+	"multiple": false
+}, {
+	"metagroup": "PARALLEL_CONTINUES",
+	"value": "PARALLEL_CONTINUES_ISSN",
+	"code": "431$x",
+	"multiple": false
+}, {
+	"metagroup": "REPLACE",
+	"value": "REPLACE_LINK",
+	"code": "432$0",
+	"multiple": false
+}, {
+	"metagroup": "REPLACE",
+	"value": "REPLACE_TITLE",
+	"code": "432$t",
+	"multiple": false
+}, {
+	"metagroup": "REPLACE",
+	"value": "REPLACE_ISSN",
+	"code": "432$x",
+	"multiple": false
+}, {
+	"metagroup": "ABSORBED",
+	"value": "ABSORBED_LINK",
+	"code": "434$0",
+	"multiple": false
+}, {
+	"metagroup": "ABSORBED",
+	"value": "ABSORBED_TITLE",
+	"code": "434$t",
+	"multiple": false
+}, {
+	"metagroup": "ABSORBED",
+	"value": "ABSORBED_ISSN",
+	"code": "434$x",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_ABSORBED",
+	"value": "PARTIALLY_ABSORBED_LINK",
+	"code": "435$0",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_ABSORBED",
+	"value": "PARTIALLY_ABSORBED_TITLE",
+	"code": "435$t",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_ABSORBED",
+	"value": "PARTIALLY_ABSORBED_ISSN",
+	"code": "435$x",
+	"multiple": false
+}, {
+	"metagroup": "FUSION",
+	"value": "FUSION_LINK",
+	"code": "436$0",
+	"multiple": false
+}, {
+	"metagroup": "FUSION",
+	"value": "FUSION_TITLE",
+	"code": "436$t",
+	"multiple": false
+}, {
+	"metagroup": "FUSION",
+	"value": "FUSION_ISSN",
+	"code": "436$x",
+	"multiple": false
+}, {
+	"metagroup": "SEPARATED",
+	"value": "SEPARATED_LINK",
+	"code": "437$0",
+	"multiple": false
+}, {
+	"metagroup": "SEPARATED",
+	"value": "SEPARATED_TITLE",
+	"code": "437$t",
+	"multiple": false
+}, {
+	"metagroup": "SEPARATED",
+	"value": "SEPARATED_ISSN",
+	"code": "437$x",
+	"multiple": false
+}, {
+	"metagroup": "CONTINUED_BY",
+	"value": "CONTINUED_BY_LINK",
+	"code": "440$0",
+	"multiple": false
+}, {
+	"metagroup": "CONTINUED_BY",
+	"value": "CONTINUED_BY_TITLE",
+	"code": "440$t",
+	"multiple": false
+}, {
+	"metagroup": "CONTINUED_BY",
+	"value": "CONTINUED_BY_ISSN",
+	"code": "440$x",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_BECOMES",
+	"value": "PARTIALLY_BECOMES_LINK",
+	"code": "441$0",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_BECOMES",
+	"value": "PARTIALLY_BECOMES_TITLE",
+	"code": "441$t",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_BECOMES",
+	"value": "PARTIALLY_BECOMES_ISSN",
+	"code": "441$x",
+	"multiple": false
+}, {
+	"metagroup": "REPLACED_BY",
+	"value": "REPLACED_BY_LINK",
+	"code": "442$0",
+	"multiple": false
+}, {
+	"metagroup": "REPLACED_BY",
+	"value": "REPLACED_BY_TITLE",
+	"code": "442$t",
+	"multiple": false
+}, {
+	"metagroup": "REPLACED_BY",
+	"value": "REPLACED_BY_ISSN",
+	"code": "442$x",
+	"multiple": false
+}, {
+	"metagroup": "ABSORBED_BY",
+	"value": "ABSORBED_BY_LINK",
+	"code": "444$0",
+	"multiple": false
+}, {
+	"metagroup": "ABSORBED_BY",
+	"value": "ABSORBED_BY_TITLE",
+	"code": "444$t",
+	"multiple": false
+}, {
+	"metagroup": "ABSORBED_BY",
+	"value": "ABSORBED_BY_ISSN",
+	"code": "444$x",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_ABSORBED_BY",
+	"value": "PARTIALLY_ABSORBED_BY_LINK",
+	"code": "445$0",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_ABSORBED_BY",
+	"value": "PARTIALLY_ABSORBED_BY_TITLE",
+	"code": "445$t",
+	"multiple": false
+}, {
+	"metagroup": "PARTIALLY_ABSORBED_BY",
+	"value": "PARTIALLY_ABSORBED_BY_ISSN",
+	"code": "445$x",
+	"multiple": false
+}, {
+	"metagroup": "SPLIT_INTO",
+	"value": "SPLIT_INTO_LINK",
+	"code": "446$0",
+	"multiple": false
+}, {
+	"metagroup": "SPLIT_INTO",
+	"value": "SPLIT_INTO_TITLE",
+	"code": "446$t",
+	"multiple": false
+}, {
+	"metagroup": "SPLIT_INTO",
+	"value": "SPLIT_INTO_ISBN",
+	"code": "446$x",
+	"multiple": false
+}, {
+	"metagroup": "MERGED_WITH",
+	"value": "MERGED_WITH_LINK",
+	"code": "447$0",
+	"multiple": false
+}, {
+	"metagroup": "MERGED_WITH",
+	"value": "MERGED_WITH_TITLE",
+	"code": "447$t",
+	"multiple": false
+}, {
+	"metagroup": "MERGED_WITH",
+	"value": "MERGED_WITH_ISSN",
+	"code": "447$x",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_EDITION_SAME_MEDIUM",
+	"value": "OTHER_EDITION_SAME_MEDIUM_LINK",
+	"code": "451$0",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_EDITION_SAME_MEDIUM",
+	"value": "OTHER_EDITION_SAME_MEDIUM_TITLE",
+	"code": "451$t",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_EDITION_SAME_MEDIUM",
+	"value": "OTHER_EDITION_SAME_MEDIUM_ISSN",
+	"code": "451$x",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_EDITION_DIFFERENT_MEDIUM",
+	"value": "OTHER_EDITION_DIFFERENT_MEDIUM_LINK",
+	"code": "452$0",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_EDITION_DIFFERENT_MEDIUM",
+	"value": "OTHER_EDITION_DIFFERENT_MEDIUM_DATE_OF_PUBLICATION",
+	"code": "452$d",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_EDITION_DIFFERENT_MEDIUM",
+	"value": "OTHER_EDITION_DIFFERENT_MEDIUM_TITLE",
+	"code": "452$t",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_EDITION_DIFFERENT_MEDIUM",
+	"value": "OTHER_EDITION_DIFFERENT_MEDIUM_ISSN",
+	"code": "452$x",
+	"multiple": false
+}, {
+	"metagroup": "TRANSLATED_AS",
+	"value": "TRANSLATED_AS_LINK",
+	"code": "453$0",
+	"multiple": false
+}, {
+	"metagroup": "TRANSLATED_AS",
+	"value": "TRANSLATED_AS_TITLE",
+	"code": "453$t",
+	"multiple": false
+}, {
+	"metagroup": "TRANSLATED_AS",
+	"value": "TRANSLATED_AS_ISSN",
+	"code": "453$x",
+	"multiple": false
+}, {
+	"metagroup": "TRANSLATION",
+	"value": "TRANSLATION_LINK",
+	"code": "454$0",
+	"multiple": false
+}, {
+	"metagroup": "TRANSLATION",
+	"value": "TRANSLATION_ORIGINAL_TITLE",
+	"code": "454$t",
+	"multiple": false
+}, {
+	"metagroup": "TRANSLATION",
+	"value": "TRANSLATION_ISSN",
+	"code": "454$x",
+	"multiple": false
+}, {
+	"metagroup": "SET",
+	"value": "SET_IDENTIFIER",
+	"code": "461$3",
+	"multiple": false
+}, {
+	"metagroup": "SET",
+	"value": "SET_LINK_TITLE",
+	"code": "461$t",
+	"multiple": false
+}, {
+	"metagroup": "SET",
+	"value": "SET_VOLUME_DESIGNATION",
+	"code": "461$v",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_RECORD_IDENTIFIER",
+	"code": "463$0",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_IDENTIFIER",
+	"code": "463$3",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_RESPONSIBILITY",
+	"code": "463$a",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_PLACE_OF_PUBLICATION",
+	"code": "463$c",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_DATE_OF_PUBLICATION",
+	"code": "463$d",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_MATERIAL_INDICATION",
+	"code": "463$p",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_TITLE",
+	"code": "463$t",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_VOLUME",
+	"code": "463$v",
+	"multiple": false
+}, {
+	"metagroup": "PIECE",
+	"value": "PIECE_LINK_ISSN",
+	"code": "463$x",
+	"multiple": false
+}, {
+	"metagroup": "COMPOSING_PART",
+	"value": "COMPOSING_PART_TITLE",
+	"code": "464$t",
+	"multiple": false
+}, {
+	"metagroup": "COMPOSING_PART",
+	"value": "COMPOSING_PART_FIRST_STATEMENT_OF_RESPONSIBILITY",
+	"code": "464$f",
+	"multiple": false
+}, {
+	"metagroup": "COMPOSING_PART",
+	"value": "COMPOSING_PART_SEC_STATEMENT_OF_RESPONSIBILITY",
+	"code": "464$g",
+	"multiple": false
+}, {
+	"metagroup": "PUBLISHEDIN",
+	"value": "PUBLISHEDIN_TITLE",
+	"code": "465$t",
+	"multiple": false
+}, {
+	"metagroup": "PUBLISHEDIN",
+	"value": "PUBLISHEDIN_ISSN",
+	"code": "465$x",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_RELATED_WORK",
+	"value": "OTHER_RELATED_WORK_LINK",
+	"code": "488$0",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_RELATED_WORK",
+	"value": "OTHER_RELATED_WORK_TITLE",
+	"code": "488$t",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_TITLE",
+	"value": "UNIFORM_TITLE_IDENTIFIER",
+	"code": "500$3",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_TITLE",
+	"value": "UNIFORM_TITLE",
+	"code": "500$a",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_TITLE",
+	"value": "UNIFORM_TITLE_DATE_OF_PUBLICATION",
+	"code": "500$k",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_TITLE",
+	"value": "SUBHEADING_ON_UNIFORM_TITLE",
+	"code": "500$l",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_TITLE",
+	"value": "UNIFORM_TITLE_LANGUAGE",
+	"code": "500$m",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTIVE_TITLE",
+	"value": "COLLECTIVE_TITLE",
+	"code": "501$a",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTIVE_TITLE",
+	"value": "COLLECTIVE_TITLE_DATE_OF_PUBLICATION",
+	"code": "501$k",
+	"multiple": false
+}, {
+	"metagroup": "COLLECTIVE_TITLE",
+	"value": "COLLECTIVE_TITLE_LANGUAGE",
+	"code": "501$m",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_HEADING",
+	"value": "UNIFORM_HEADING",
+	"code": "503$a",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_HEADING",
+	"value": "UNIFORM_HEADING_TITLE_OF_PART",
+	"code": "503$i",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_HEADING",
+	"value": "UNIFORM_HEADING_YEAR",
+	"code": "503$j",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_HEADING",
+	"value": "UNIFORM_HEADING_PLACE",
+	"code": "503$m",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_HEADING",
+	"value": "UNIFORM_HEADING_INSTITUTION_IN_PLACE",
+	"code": "503$n",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_PARALLEL_TITLE",
+	"value": "UNIFORM_PARALLEL_TITLE_PROPER",
+	"code": "510$a",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_PARALLEL_TITLE",
+	"value": "UNIFORM_PARALLEL_TITLE_OTHER_INFORMATION",
+	"code": "510$e",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_PARALLEL_TITLE",
+	"value": "UNIFORM_PARALLEL_TITLE_NUMBER_OF_PART",
+	"code": "510$h",
+	"multiple": false
+}, {
+	"metagroup": "UNIFORM_PARALLEL_TITLE",
+	"value": "UNIFORM_PARALLEL_TITLE_LANGUAGE",
+	"code": "510$z",
+	"multiple": false
+}, {
+	"metagroup": "COVER_TITLE",
+	"value": "COVER_TITLE",
+	"code": "512$a",
+	"multiple": false
+}, {
+	"metagroup": "COVER_TITLE",
+	"value": "COVER_TITLE_OTHER_INFORMATION",
+	"code": "512$e",
+	"multiple": false
+}, {
+	"metagroup": "RUNNING_TITLE",
+	"value": "RUNNING_TITLE",
+	"code": "515$a",
+	"multiple": false
+}, {
+	"metagroup": "SPINE_TITLE",
+	"value": "SPINE_TITLE",
+	"code": "516$a",
+	"multiple": false
+}, {
+	"metagroup": "SPINE_TITLE",
+	"value": "SPINE_TITLE_OTHER_INFORMATION",
+	"code": "516$e",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_VARIANT_TITLE",
+	"value": "OTHER_VARIANT_TITLE",
+	"code": "517$a",
+	"multiple": false
+}, {
+	"metagroup": "OTHER_VARIANT_TITLE",
+	"value": "OTHER_VARIANT_TITLE_OTHER_INFORMATION",
+	"code": "517$e",
+	"multiple": false
+}, {
+	"metagroup": "FORMER_TITLE",
+	"value": "FORMER_TITLE",
+	"code": "520$a",
+	"multiple": false
+}, {
+	"metagroup": "FORMER_TITLE",
+	"value": "FORMER_TITLE_OTHER_INFORMATION",
+	"code": "520$e",
+	"multiple": false
+}, {
+	"metagroup": "FORMER_TITLE",
+	"value": "FORMER_TITLE_VOLUME_OR_DATES",
+	"code": "520$j",
+	"multiple": false
+}, {
+	"metagroup": "KEY_TITLE",
+	"value": "KEY_TITLE",
+	"code": "530$a",
+	"multiple": false
+}, {
+	"metagroup": "KEY_TITLE",
+	"value": "KEY_TITLE_QUALIFIER",
+	"code": "530$b",
+	"multiple": false
+}, {
+	"metagroup": "ABBREVIATED_TITLE",
+	"value": "ABBREVIATED_TITLE",
+	"code": "531$a",
+	"multiple": false
+}, {
+	"metagroup": "ABBREVIATED_TITLE",
+	"value": "ABBREVIATED_TITLE_QUALIFIER",
+	"code": "531$b",
+	"multiple": false
+}, {
+	"metagroup": "EXPANDED_TITLE",
+	"value": "EXPANDED_TITLE",
+	"code": "532$a",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUER_ADDITIONAL",
+	"value": "CATALOGUER_ADDITIONAL_TITLE",
+	"code": "540$a",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUER_TRANSLATED",
+	"value": "CATALOGUER_TRANSLATED_TITLE",
+	"code": "541$a",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUER_TRANSLATED",
+	"value": "CATALOGUER_TRANSLATED_LANGUAGE",
+	"code": "541$z",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_SYSTEM_CODE",
+	"code": "600$2",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_IDENTIFIER",
+	"code": "600$3",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME",
+	"code": "600$a",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_OTHER_PART",
+	"code": "600$b",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_ADDITION",
+	"code": "600$c",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_ROMAN_NUMERAL",
+	"code": "600$d",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_DATES",
+	"code": "600$f",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_TOPICAL_SUBDIVISION",
+	"code": "600$x",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_PERSONAL",
+	"value": "SUBJECT_PERSONAL_NAME_GEOGRAPHICAL_SUBDIVISION",
+	"code": "600$y",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_CORPORATE",
+	"value": "SUBJECT_CORPORATE_NAME_SYSTEM_CODE",
+	"code": "601$2",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_CORPORATE",
+	"value": "SUBJECT_CORPORATE_IDENTIFIER",
+	"code": "601$3",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_CORPORATE",
+	"value": "SUBJECT_CORPORATE_NAME",
+	"code": "601$a",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_CORPORATE",
+	"value": "SUBJECT_CORPORATE_OTHER_PART",
+	"code": "601$b",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_CORPORATE",
+	"value": "SUBJECT_CORPORATE_ADDITION",
+	"code": "601$c",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_CORPORATE",
+	"value": "SUBJECT_CORPORATE_TOPICAL_SUBDIVISION",
+	"code": "601$x",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_CORPORATE",
+	"value": "SUBJECT_CORPORATE_CHRONOLOGICAL_SUBDIVISION",
+	"code": "601$z",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_TITLE",
+	"value": "SUBJECT_TITLE_IDENTIFIER",
+	"code": "605$3",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_TITLE",
+	"value": "SUBJECT_TITLE_NAME",
+	"code": "605$a",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_COMMON",
+	"value": "SUBJECT_COMMON_NAME_SYSTEM_CODE",
+	"code": "606$2",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_COMMON",
+	"value": "SUBJECT_COMMON_NAME_IDENTIFIER",
+	"code": "606$3",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_COMMON",
+	"value": "SUBJECT_COMMON_NAME",
+	"code": "606$a",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_COMMON",
+	"value": "SUBJECT_COMMON_NAME_TOPICAL_SUBDIVISION",
+	"code": "606$x",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_COMMON",
+	"value": "SUBJECT_COMMON_NAME_GEOGRAPHICAL_SUBDIVISION",
+	"code": "606$y",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_COMMON",
+	"value": "SUBJECT_COMMON_NAME_CHRONOLOGICAL_SUBDIVISION",
+	"code": "606$z",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_GEOGRAPHICAL",
+	"value": "SUBJECT_GEOGRAPHICAL_SYSTEM_CODE",
+	"code": "607$2",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_GEOGRAPHICAL",
+	"value": "SUBJECT_GEOGRAPHICAL_IDENTIFIER",
+	"code": "607$3",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_GEOGRAPHICAL",
+	"value": "SUBJECT_GEOGRAPHICAL_NAME",
+	"code": "607$a",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_GEOGRAPHICAL",
+	"value": "SUBJECT_GEOGRAPHICAL_TOPICAL_SUBDIVISION",
+	"code": "607$x",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_GEOGRAPHICAL",
+	"value": "SUBJECT_GEOGRAPHICAL_GEOGRAPHICAL_SUBDIVISION",
+	"code": "607$y",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_GEOGRAPHICAL",
+	"value": "SUBJECT_GEOGRAPHICAL_CHRONOLOGICAL_SUBDIVISION",
+	"code": "607$z",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FORM",
+	"value": "SUBJECT_FORM_IDENTIFIER",
+	"code": "608$3",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FORM",
+	"value": "SUBJECT_FORM_SYSTEM_CODE",
+	"code": "608$2",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FORM",
+	"value": "SUBJECT_FORM_NAME",
+	"code": "608$a",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FREE_VOCABULARY",
+	"value": "SUBJECT_FREE_VOCABULARY_SUSTEM_CODE",
+	"code": "610$2",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FREE_VOCABULARY",
+	"value": "SUBJECT_FREE_VOCABULARY_IDENTIFIER",
+	"code": "610$3",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FREE_VOCABULARY",
+	"value": "SUBJECT_FREE_VOCABULARY",
+	"code": "610$a",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FREE_VOCABULARY",
+	"value": "SUBJECT_FREE_VOCABULARY_OTHER_PART",
+	"code": "610$b",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FREE_VOCABULARY",
+	"value": "SUBJECT_FREE_VOCABULARY_ADDITIONAL_INFORMATION",
+	"code": "610$e",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_FREE_VOCABULARY",
+	"value": "SUBJECT_FREE_VOCABULARY_CATEGORY_SUBDIVISION",
+	"code": "610$x",
+	"multiple": false
+}, {
+	"metagroup": "SUBJECT_GEOGRAPHIC",
+	"value": "SUBJECT_GEOGRAPHIC_AREA_CODE",
+	"code": "660$a",
+	"multiple": false
+}, {
+	"metagroup": "UDC",
+	"value": "UDC_NUMBER",
+	"code": "675$a",
+	"multiple": false
+}, {
+	"metagroup": "UDC",
+	"value": "UDC_EDITION",
+	"code": "675$v",
+	"multiple": false
+}, {
+	"metagroup": "UDC",
+	"value": "UDC_LANGUAGE_OF_EDITION",
+	"code": "675$z",
+	"multiple": false
+}, {
+	"metagroup": "DEWEY",
+	"value": "DEWEY_DECIMAL_NUMBER",
+	"code": "676$a",
+	"multiple": false
+}, {
+	"metagroup": "DEWEY",
+	"value": "DEWEY_EDITION",
+	"code": "676$v",
+	"multiple": false
+}, {
+	"metagroup": "DEWEY",
+	"value": "DEWEY_LANGUAGE_OF_EDITION",
+	"code": "676$z",
+	"multiple": false
+}, {
+	"metagroup": "LOC_CLASS",
+	"value": "LOC_CLASS_NUMBER",
+	"code": "680$a",
+	"multiple": false
+}, {
+	"metagroup": "CLASSIFICATION_SPECIFIC_INDEX",
+	"value": "CLASSIFICATION_SPECIFIC_INDEX_SYSTEM_CODE",
+	"code": "686$2",
+	"multiple": false
+}, {
+	"metagroup": "CLASSIFICATION_SPECIFIC_INDEX",
+	"value": "CLASSIFICATION_SPECIFIC_INDEX_IDENTIFIER",
+	"code": "686$9",
+	"multiple": false
+}, {
+	"metagroup": "CLASSIFICATION_SPECIFIC_INDEX",
+	"value": "CLASSIFICATION_SPECIFIC_INDEX",
+	"code": "686$a",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_IDENTIFIER",
+	"code": "700$3",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_RELATOR_CODE",
+	"code": "700$4",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_NAME",
+	"code": "700$a",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_NAME_OTHER_PART",
+	"code": "700$b",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_ADDITIONS_TO_NAME",
+	"code": "700$c",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_ROMAN_NUMERAL",
+	"code": "700$d",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_DATES",
+	"code": "700$f",
+	"multiple": false
+}, {
+	"metagroup": "PRIMARY_RESP",
+	"value": "PRIMARY_RESP_AFFILIATION",
+	"code": "700$p",
+	"multiple": false
+}, {
+	"metagroup": "ALTERNATIVE_RESP",
+	"value": "ALTERNATIVE_RESP_IDENTIFIER",
+	"code": "701$3",
+	"multiple": false
+}, {
+	"metagroup": "ALTERNATIVE_RESP",
+	"value": "ALTERNATIVE_RESP_RELATOR_CODE",
+	"code": "701$4",
+	"multiple": false
+}, {
+	"metagroup": "ALTERNATIVE_RESP",
+	"value": "ALTERNATIVE_RESP_NAME",
+	"code": "701$a",
+	"multiple": false
+}, {
+	"metagroup": "ALTERNATIVE_RESP",
+	"value": "ALTERNATIVE_RESP_NAME_OTHER_PART",
+	"code": "701$b",
+	"multiple": false
+}, {
+	"metagroup": "ALTERNATIVE_RESP",
+	"value": "ALTERNATIVE_RESP_ADDITIONS_TO_NAME",
+	"code": "701$c",
+	"multiple": false
+}, {
+	"metagroup": "ALTERNATIVE_RESP",
+	"value": "ALTERNATIVE_RESP_DATES",
+	"code": "701$f",
+	"multiple": false
+}, {
+	"metagroup": "SECONDARY_RESP",
+	"value": "SECONDARY_RESP_IDENTIFIER",
+	"code": "702$3",
+	"multiple": false
+}, {
+	"metagroup": "SECONDARY_RESP",
+	"value": "SECONDARY_RESP_RELATOR_CODE",
+	"code": "702$4",
+	"multiple": false
+}, {
+	"metagroup": "SECONDARY_RESP",
+	"value": "SECONDARY_RESP_NAME",
+	"code": "702$a",
+	"multiple": false
+}, {
+	"metagroup": "SECONDARY_RESP",
+	"value": "SECONDARY_RESP_NAME_OTHER_PART",
+	"code": "702$b",
+	"multiple": false
+}, {
+	"metagroup": "SECONDARY_RESP",
+	"value": "SECONDARY_RESP_ADDITIONS_TO_NAME",
+	"code": "702$c",
+	"multiple": false
+}, {
+	"metagroup": "SECONDARY_RESP",
+	"value": "SECONDARY_RESP_DATES",
+	"code": "702$f",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_IDENTIFIER",
+	"code": "710$3",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_RELATOR_CODE",
+	"code": "710$4",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_NAME",
+	"code": "710$a",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_NAME_OTHER_PART",
+	"code": "710$b",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_ADDITIONS_TO_NAME",
+	"code": "710$c",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_MEETING_NUMBER",
+	"code": "710$d",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_MEETING_LOCATION",
+	"code": "710$e",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_PRIMARY_RESP",
+	"value": "CORPORATE_PRIMARY_RESP_MEETING_DATE",
+	"code": "710$f",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_ALTERNATIVE_RESP",
+	"value": "CORPORATE_ALTERNATIVE_RESP_IDENTIFIER",
+	"code": "711$3",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_ALTERNATIVE_RESP",
+	"value": "CORPORATE_ALTERNATIVE_RESP_RELATOR_CODE",
+	"code": "711$4",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_ALTERNATIVE_RESP",
+	"value": "CORPORATE_ALTERNATIVE_RESP_NAME",
+	"code": "711$a",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_ALTERNATIVE_RESP",
+	"value": "CORPORATE_ALTERNATIVE_RESP_NAME_OTHER_PART",
+	"code": "711$b",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_ALTERNATIVE_RESP",
+	"value": "CORPORATE_ALTERNATIVE_RESP_ADDITIONS_TO_NAME",
+	"code": "711$c",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_IDENTIFIER",
+	"code": "712$3",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_RELATOR_CODE",
+	"code": "712$4",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_NAME",
+	"code": "712$a",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_NAME_OTHER_PART",
+	"code": "712$b",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_ADDITIONS_TO_NAME",
+	"code": "712$c",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_MEETING_NUMBER",
+	"code": "712$d",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_MEETING_LOCATION",
+	"code": "712$e",
+	"multiple": false
+}, {
+	"metagroup": "CORPORATE_SEC_RESP",
+	"value": "CORPORATE_SEC_RESP_MEETING_DATE",
+	"code": "712$f",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUING",
+	"value": "CATALOGUING_SOURCE_FORMAT_CODE",
+	"code": "801$2",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUING",
+	"value": "CATALOGUING_COUNTRY",
+	"code": "801$a",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUING",
+	"value": "CATALOGUING_AGENCY",
+	"code": "801$b",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUING",
+	"value": "CATALOGUING_RECORD_UPDATE_DATE",
+	"code": "801$c",
+	"multiple": false
+}, {
+	"metagroup": "CATALOGUING",
+	"value": "CATALOGUING_CATALOGUING_RULES",
+	"code": "801$g",
+	"multiple": false
+}, {
+	"metagroup": "ELECTRONIC_RESOURCE",
+	"value": "ELECTRONIC_RESOURCE_LINK",
+	"code": "856$2",
+	"multiple": false
+}, {
+	"metagroup": "ELECTRONIC_RESOURCE",
+	"value": "ELECTRONIC_RESOURCE_HOST_NAME",
+	"code": "856$a",
+	"multiple": false
+}, {
+	"metagroup": "ELECTRONIC_RESOURCE",
+	"value": "ELECTRONIC_RESOURCE_ACCESS_DATE",
+	"code": "856$e",
+	"multiple": false
+}, {
+	"metagroup": "ELECTRONIC_RESOURCE",
+	"value": "ELECTRONIC_RESOURCE_URL",
+	"code": "856$u",
+	"multiple": false
+}, {
+	"metagroup": "ELECTRONIC_RESOURCE",
+	"value": "ELECTRONIC_RESOURCE_CODED_DATA",
+	"code": "135$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_901",
+	"value": "MARC_FIELD_901$a",
+	"code": "901$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_901",
+	"value": "MARC_FIELD_901$b",
+	"code": "901$b",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_901",
+	"value": "MARC_FIELD_901$c",
+	"code": "901$c",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_901",
+	"value": "MARC_FIELD_901$d",
+	"code": "901$d",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_901",
+	"value": "MARC_FIELD_902$3",
+	"code": "902$3",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_901",
+	"value": "MARC_FIELD_902$a",
+	"code": "902$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_901",
+	"value": "MARC_FIELD_903$a",
+	"code": "903$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_916",
+	"value": "MARC_FIELD_916$5",
+	"code": "916$5",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_916",
+	"value": "MARC_FIELD_916$a",
+	"code": "916$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_933",
+	"value": "MARC_FIELD_933$3",
+	"code": "933$3",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_933",
+	"value": "MARC_FIELD_933$a",
+	"code": "933$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_942",
+	"value": "MARC_FIELD_942$n",
+	"code": "942$n",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$4",
+	"code": "955$4",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$5",
+	"code": "955$5",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$6",
+	"code": "955$6",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$7",
+	"code": "955$7",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$a",
+	"code": "955$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$c",
+	"code": "955$c",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$d",
+	"code": "955$d",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$e",
+	"code": "955$e",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$k",
+	"code": "955$k",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$m",
+	"code": "955$m",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$n",
+	"code": "955$n",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$o",
+	"code": "955$o",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$r",
+	"code": "955$r",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$y",
+	"code": "955$y",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_955",
+	"value": "MARC_FIELD_955$z",
+	"code": "955$z",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$4",
+	"code": "956$4",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$6",
+	"code": "956$6",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$a",
+	"code": "956$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$c",
+	"code": "956$c",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$d",
+	"code": "956$d",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$e",
+	"code": "956$e",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$k",
+	"code": "956$k",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$m",
+	"code": "956$m",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$n",
+	"code": "956$n",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$o",
+	"code": "956$o",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$u",
+	"code": "956$u",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$y",
+	"code": "956$y",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_956",
+	"value": "MARC_FIELD_956$z",
+	"code": "956$z",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$9",
+	"code": "995$9",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$b",
+	"code": "995$b",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$c",
+	"code": "995$c",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$d",
+	"code": "995$d",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$e",
+	"code": "995$e",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$f",
+	"code": "995$f",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$k",
+	"code": "995$k",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$l",
+	"code": "995$l",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$m",
+	"code": "995$m",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$n",
+	"code": "995$n",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$o",
+	"code": "995$o",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$s",
+	"code": "995$s",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$u",
+	"code": "995$u",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$v",
+	"code": "995$v",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_995",
+	"value": "MARC_FIELD_995$w",
+	"code": "995$w",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_997",
+	"value": "MARC_FIELD_997$3",
+	"code": "997$3",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_997",
+	"value": "MARC_FIELD_997$a",
+	"code": "997$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_997",
+	"value": "MARC_FIELD_997$c",
+	"code": "997$c",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_997",
+	"value": "MARC_FIELD_997$d",
+	"code": "997$d",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_997",
+	"value": "MARC_FIELD_997$g",
+	"code": "997$g",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_997",
+	"value": "MARC_FIELD_997$t",
+	"code": "997$t",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_998",
+	"value": "MARC_FIELD_998$3",
+	"code": "998$3",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_998",
+	"value": "MARC_FIELD_998$a",
+	"code": "998$a",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_998",
+	"value": "MARC_FIELD_998$c",
+	"code": "998$c",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_998",
+	"value": "MARC_FIELD_998$d",
+	"code": "998$d",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_998",
+	"value": "MARC_FIELD_998$i",
+	"code": "998$i",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_998",
+	"value": "MARC_FIELD_998$t",
+	"code": "998$t",
+	"multiple": false
+}, {
+	"metagroup": "MARC_FIELD_998",
+	"value": "MARC_FIELD_998$w",
+	"code": "998$w",
+	"multiple": false
+}]

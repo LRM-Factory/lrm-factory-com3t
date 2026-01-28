@@ -1,0 +1,11 @@
+.table>:not(caption)>*>* {
+    background: transparent
+}
+
+tr.even{
+    background-color: #fd7e140d;
+}
+
+tr.odd{
+    background-color: #fd7e1429;
+}

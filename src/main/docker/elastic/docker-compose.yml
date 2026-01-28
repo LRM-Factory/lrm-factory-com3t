@@ -1,0 +1,33 @@
+version: "3.3"
+
+networks:
+  proxy:
+    external: true
+  internal:
+    external: false
+
+services:
+
+  elasticsearchdb:
+    image: "elasticsearch:8.10.1"
+    restart: unless-stopped
+    environment:
+      - "ES_JAVA_OPTS=-Xmx24g"
+      - cluster.name=dockercluster
+      - xpack.security.enabled=false
+      - XPACK_SECURITY_ENABLED=false
+      - XPACK_REPORTING_ENABLED=false
+      - XPACK_MONITORING_ENABLED=false
+      - discovery.type=single-node
+    labels:
+      - traefik.enable:false
+    networks:
+      - internal
+    ports:
+      - 9200:9200
+    volumes: 
+      - esdata01:/usr/share/elasticsearch/data
+
+volumes: 
+  esdata01: 
+    driver: local

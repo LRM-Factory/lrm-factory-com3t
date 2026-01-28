@@ -1,0 +1,10 @@
+# Data
+/h2data
+
+# IDE
+.idea/
+
+# Project
+/node_modules
+/target
+/node
